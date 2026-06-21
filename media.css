@@ -1,0 +1,115 @@
+body{
+    background-color: aliceblue;
+}
+
+h1{
+color: purple;
+}
+
+h2,h3{
+    color: purple;
+}
+header {
+    display: flex;
+justify-content: space-between;
+}
+
+.hamburger{
+    
+    width: 50px;
+    height: 40px;
+    border-radius: 15px;
+    padding: 10px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+
+
+}
+.line{
+    width: 85%;
+    height: 1px;
+    background-color: purple;
+    border-radius: 5px;
+    padding: 3px;
+}
+
+
+
+
+nav ul{
+display: flex;
+gap: 10px;
+list-style-type: none;
+display: none;
+color: purple;
+}
+
+.mobile{
+ border:2px solid black;
+ border-radius: 5px; 
+ padding: 10px;
+ margin: 10px; 
+ width:45%; 
+ background-color: purple;
+}
+
+.mobile1{
+border:2px solid black ;
+border-radius: 5px;
+padding: 10px;
+margin: 10px;
+width: 45%;
+background-color: purple;
+}
+
+.mobile2{
+ border:2px solid black ;
+ border-radius: 5px;
+ padding: 10px;
+margin: 10px;
+width: 45%;  
+background-color: purple; 
+}
+
+
+.box{
+ display: grid;   
+ grid-template-columns: 1fr;
+ gap: 16px;
+}
+
+
+@media (min-width: 600px) {
+    nav ul{
+       display: flex;
+gap: 10px;
+list-style-type: none; 
+    }
+    .hamburger{
+        display: none;
+    }
+
+    .box{
+ grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+@media (min-width:922px) {
+   .hamburger{
+    display: none;
+   } 
+
+   
+ nav ul{
+       display: flex;
+gap: 10px;
+list-style-type: none; 
+}
+
+.box{
+    
+     grid-template-columns: repeat(3, 1fr);   
+}
+}
